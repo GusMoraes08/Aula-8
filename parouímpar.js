@@ -1,0 +1,8 @@
+function par_ou_impar(numero) {
+  if (numero % 2 === 0) {
+    console.log("O número é par");
+  } else {
+    console.log("O número é ímpar");
+  }
+}
+par_ou_impar(7);
